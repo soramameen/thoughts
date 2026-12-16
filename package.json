@@ -1,0 +1,13 @@
+{
+  "name": "thoughts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "node build.mjs && cf deploy ./dist"
+  },
+  "devDependencies": {
+    "cf": "^1.1.0",
+    "marked": "^15.0.0"
+  }
+}
